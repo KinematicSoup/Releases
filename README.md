@@ -1,6 +1,6 @@
 # Releases
 
-This repository contains official releases for both KinematicSoup project2:
+This repository contains official releases for both KinematicSoup projects:
 
 Scene Fusion: Real-time scene collaboration for Unity.
 
