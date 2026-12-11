@@ -26,3 +26,5 @@ More information is available on our website at https://kinematicsoup.com/
 Documentation for Reactor: https://docs.kinematicsoup.com/Reactor/
 
 Documentation for Scene Fusion: https://docs.kinematicsoup.com/SceneFusion/
+
+Unity's documentation on installing packages from git urls: https://docs.unity.com/en-us/engine/6000.0/manual/packages-list/managing-packages-window/upm-ui-actions/upm-ui-giturl
