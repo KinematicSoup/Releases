@@ -16,7 +16,7 @@ For Reactor copy it from https://www.kinematicsoup.com/reactor/install/
 
 For Scene Fusion copy it from https://www.kinematicsoup.com/scene-fusion/install/
 
-Then open Unity's package manager (Windows -> Package Manager), click "+", then "Add package from git url".
+Then open Unity's package manager (Window -> Package Manager), click "+", then "Add package from git url".
 
 You will need to have git installed on your machine for the package manager to install the package successfully.
 
