@@ -13,6 +13,7 @@ Each project folder contains the version backlog. We recommend always using the 
 The easiest way to install the most recent version is to copy the git url from our website.
 
 For Reactor copy it from https://www.kinematicsoup.com/reactor/install/
+
 For Scene Fusion copy it from https://www.kinematicsoup.com/scene-fusion/install/
 
 Then open Unity's package manager (Windows -> Package Manager), click "+", then "Add package from git url".
